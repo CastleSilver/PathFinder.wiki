@@ -13,7 +13,7 @@
 
 ---
 
-## 배운 내용들
+## I Learned
 
 + [UserDefaults, Realm의 차이점과 특징]()
 + [Swift 에서 x, y 파라미터의 의미]()
