@@ -5,20 +5,15 @@
 
 ## Convention
 
-🔗 [Git-Flow]()
+🔗 [Git-Flow](https://github.com/CastleSilver/PathFinder/wiki/Convention-%7C-Git-Flow)
 
 </br>
 
-💌 [Code Convention]()
+💌 [Code Convention](https://github.com/CastleSilver/PathFinder/wiki/Convention-%7C-Code-Convention)
 
 ---
 
 ## I Learned
 
-+ [UserDefaults, Realm의 차이점과 특징]()
-+ [Swift 에서 x, y 파라미터의 의미]()
-+ [UIView 에서 Content Mode]()
-+ [UIStackView와 Auto Layout 설정]()
-+ [CLLocationManager를 이용한 내 위치 정보 받기]()
-+ [Framework 사용 시 Embeded 설정 값 차이에 대하여]()
-+ [Push와 Present 차이]()
++ [UserDefaults, Realm의 차이점과 특징](https://github.com/CastleSilver/PathFinder/wiki/IL-%7C-UserDefaults,-Realm%EC%9D%98-%EC%B0%A8%EC%9D%B4%EC%A0%90%EA%B3%BC-%ED%8A%B9%EC%A7%95)
++ [UIView 에서 Content Mode](https://github.com/CastleSilver/PathFinder/wiki/IL-%7C-UIView-%EC%97%90%EC%84%9C-Content-Mode)
